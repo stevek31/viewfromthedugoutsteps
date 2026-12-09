@@ -1,0 +1,13 @@
+/* Night Game brand tokens. Keep in sync with brand/tokens.json */
+:root {
+  --night: #0B1220;
+  --slate: #1B2740;
+  --floodlight: #FFE27A;
+  --blue: #6F9BF2;
+  --mist: #C5CEE0;
+  --white: #F5F7FB;
+  --deep-blue: #2B4C9B;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+html, body { margin: 0; padding: 0; }

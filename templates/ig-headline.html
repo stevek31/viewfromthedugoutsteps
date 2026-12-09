@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Instagram headline card, 1080x1080</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="brand.css">
+<style>
+  /* Placeholders in double braces are filled by scripts/render.mjs */
+  .card { width: 1080px; height: 1080px; box-sizing: border-box; padding: 80px; background: var(--floodlight); color: var(--night); font-family: var(--font-display); display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+  .top, .foot { display: flex; justify-content: space-between; align-items: center; }
+  .tag { font: 500 26px/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; border: 3px solid var(--night); border-radius: 999px; padding: 12px 28px; }
+  .headline { font: 700 {{headlineSize}}px/1 var(--font-display); letter-spacing: -.03em; }
+  .brand { display: flex; align-items: center; gap: 16px; font: 700 24px/1.1 var(--font-display); }
+  .handle { font: 500 24px/1.3 var(--font-mono); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top">
+    <div class="tag">{{tag}}</div>
+    <svg width="120" height="90" viewBox="0 0 120 90" aria-hidden="true"><circle cx="90" cy="15" r="9" fill="#2B4C9B"/><circle cx="60" cy="45" r="9" fill="#0B1220"/><circle cx="90" cy="45" r="9" fill="#0B1220"/><circle cx="30" cy="75" r="9" fill="#0B1220"/><circle cx="60" cy="75" r="9" fill="#0B1220"/><circle cx="90" cy="75" r="9" fill="#0B1220"/></svg>
+  </div>
+  <div class="headline">{{headline}}</div>
+  <div class="foot">
+    <div class="brand">
+      <svg width="56" height="56" viewBox="0 0 120 120" role="img" aria-label="Logo mark"><circle cx="60" cy="60" r="55" fill="none" stroke="#0B1220" stroke-width="6"/><circle cx="82" cy="40" r="8" fill="#2B4C9B"/><circle cx="60" cy="62" r="8" fill="#0B1220"/><circle cx="82" cy="62" r="8" fill="#0B1220"/><circle cx="38" cy="84" r="8" fill="#0B1220"/><circle cx="60" cy="84" r="8" fill="#0B1220"/><circle cx="82" cy="84" r="8" fill="#0B1220"/></svg>
+      <div>view from the<br>dugout steps</div>
+    </div>
+    <div class="handle">@viewfromthedugoutsteps</div>
+  </div>
+</div>
+</body>
+</html>

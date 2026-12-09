@@ -1,0 +1,12 @@
+{
+  "name": "viewfromthedugoutsteps",
+  "private": true,
+  "type": "module",
+  "description": "Brand kit, templates and site for View from the Dugout Steps",
+  "scripts": {
+    "render": "node scripts/render.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
